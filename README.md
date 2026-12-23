@@ -41,3 +41,7 @@ The sender and Bluetooth transfer have been tested with host simulations; **the 
 The ZIP contains the source code, build manifest, tests, technical documentation, and 65 rendered app screenshots. The project's recorded host test run reports 6,286 checks passing, and the FAP was built against the Momentum SDK. Screenshots are rendered previews, not photos of a physical Flipper.
 
 This app runs independently and does not replace the stock file browser.
+
+## License
+
+This project is licensed under the [GNU General Public License v3.0](LICENSE).
